@@ -1,0 +1,16 @@
+# MATLAB & Simulink Cache / Temp Files
+*.asv
+*.m~
+*.slxc
+*.slx.r*
+*.autosave
+*.mex*
+slprj/
+sfprj/
+codegen/
+*.fig
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
