@@ -83,5 +83,5 @@
 * **Lab 3:** Run `Lab3Prep.m` to compute the Igus ReBeL symbolic forward kinematics, 5-testcase TCP poses, and symbolic image Jacobian $J_v$.
 
 ```bash
-git clone [https://github.com/](https://github.com/)Anniii001/ur10-kinematics-visual-servoing.git
+git clone [https://github.com/](https://github.com/)AniketSherigar/ur10-kinematics-visual-servoing.git
 ```
